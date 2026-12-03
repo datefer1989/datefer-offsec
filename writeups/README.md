@@ -21,5 +21,6 @@ Writeups **sanitizados y orientados a técnica**: me centro en la **metodología
 | [default creds + Python import hijack](./defaultcreds-python-import-hijack.md) | Lab | Linux | **realm = nombre de app** (servidor≠app) → default creds → consola web → **sudo python + import hijacking** → root |
 | [Gerapy RCE + cap_setuid](./gerapy-rce-capability-setuid.md) | Lab | Linux | **Gerapy** default creds → **CVE-2021-43857** → cuenta de servicio → **capability `cap_setuid`** en python → root |
 | [CS-Cart RCE + .phtml](./cscart-admin-rce-phtml.md) | Lab | Linux | no tunelar un vector → **CS-Cart** `/admin` default creds → **authenticated RCE** (`.php`→`.phtml`) → reuso de pass → **sudo ALL** → root |
+| [WordPress RCE + AlwaysInstallElevated](./wordpress-rce-alwaysinstallelevated.md) | Lab | Windows | SMB **guest** → loot → **WordPress** RCE → (sin SeImpersonate) bajar la lista → **AlwaysInstallElevated** → SYSTEM |
 
 > 🌱 Se amplía con cada máquina que rooteo. Writeups de **laboratorios de pago** → siempre en modo técnica, sin nombre de máquina (respeto de los términos de la plataforma). Prioridad: Active Directory puro y pivoting.
