@@ -23,5 +23,6 @@ Writeups **sanitizados y orientados a técnica**: me centro en la **metodología
 | [CS-Cart RCE + .phtml](./cscart-admin-rce-phtml.md) | Lab | Linux | no tunelar un vector → **CS-Cart** `/admin` default creds → **authenticated RCE** (`.php`→`.phtml`) → reuso de pass → **sudo ALL** → root |
 | [WordPress RCE + AlwaysInstallElevated](./wordpress-rce-alwaysinstallelevated.md) | Lab | Windows | SMB **guest** → loot → **WordPress** RCE → (sin SeImpersonate) bajar la lista → **AlwaysInstallElevated** → SYSTEM |
 | [AD: description → ReadLAPSPassword → DA](./ad-readlapspassword-to-da.md) | Lab | Windows (AD) | LDAP **anon bind** → user list → **pass en `description`** → BloodHound → **ReadLAPSPassword** sobre el DC → **LAPS = Domain Admin** (DC → sin `--local-auth`) |
+| [RFI + egress + DB doble base64 + /etc/passwd](./rfi-restricted-egress-db-creds-writable-passwd.md) | Lab | Linux | **galería PHP RFI** → reverse por **puerto de servicio permitido** (egress filtrado) → creds MySQL en config del webroot → tabla users **doble base64** → SSH → **/etc/passwd escribible** → UID 0 |
 
 > 🌱 Se amplía con cada máquina que rooteo. Writeups de **laboratorios de pago** → siempre en modo técnica, sin nombre de máquina (respeto de los términos de la plataforma). Prioridad: Active Directory puro y pivoting.
